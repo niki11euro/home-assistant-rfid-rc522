@@ -1,0 +1,1 @@
+# home-assistant-rfid-rc522
